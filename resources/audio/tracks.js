@@ -1161,7 +1161,7 @@ const BIBLE_TRACKS = [
   },
   {
     day: 117,
-    title: "The Guilt Offering",
+    title: "Guilt Offering",
     duration: "51:28 min",
     verse: "Leviticus 5:14–6:7",
     desc: "Discover why the guilt offering was required, when it was given, and how it points to Jesus Christ.",
