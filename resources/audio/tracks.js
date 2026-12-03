@@ -1167,6 +1167,15 @@ const BIBLE_TRACKS = [
     desc: "Discover why the guilt offering was required, when it was given, and how it points to Jesus Christ.",
     category: "Leviticus"
   },
+  {
+    day: 118,
+    title: "How to Pray? & How Not to Pray?",
+    file: "How to Pray & How not to Pray",
+    duration: "35:58 min",
+    verse: "Luke 18:1–14",
+    desc: "Understand the importance of persistent prayer, humility, through Jesus' parables of the persistent widow and the Pharisee and the tax collector.",
+    category: "Parables"
+  },
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
