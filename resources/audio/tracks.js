@@ -1176,6 +1176,30 @@ const BIBLE_TRACKS = [
     desc: "Understand the importance of persistent prayer, humility, through Jesus' parables of the persistent widow and the Pharisee and the tax collector.",
     category: "Parables"
   },
+  {
+    day: 119,
+    title: "Parable of the Sower",
+    duration: "32:23 min",
+    verse: "Matthew 13:1–23",
+    desc: "Understand the meaning of the four types of soil, how people respond to God's Word, and what it takes to bear spiritual fruit.",
+    category: "Parables"
+  },
+  {
+    day: 120,
+    title: "David & Goliath",
+    duration: "69:56 min",
+    verse: "1 Samuel 17:1–58",
+    desc: "Learn how David faced Goliath with faith in God, overcame fear, and trusted in the Lord rather than human strength.",
+    category: "Characters"
+  },
+  {
+    day: 121,
+    title: "Daniel - Chapter 3",
+    duration: "51:03 min",
+    verse: "Daniel 3",
+    desc: "Learn how Daniel 3 friends stood firm in their faith, refused to worship the golden image, and experienced God's protection",
+    category: "Prophets"
+  }
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
