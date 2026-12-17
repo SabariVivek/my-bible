@@ -1199,6 +1199,22 @@ const BIBLE_TRACKS = [
     verse: "Daniel 3",
     desc: "Learn how Daniel 3 friends stood firm in their faith, refused to worship the golden image, and experienced God's protection",
     category: "Prophets"
+  },
+  {
+    day: 122,
+    title: "We are Servant (slave) of God",
+    duration: "35:17 min",
+    verse: "Luke 17:7–10",
+    desc: "Learn what it means to be servants of God, and remain humble, knowing that we have only done what we were commanded to do.",
+    category: "Foundation"
+  },
+  {
+    day: 123,
+    title: "The Deception of the Gibeonites",
+    duration: "41:22 min",
+    verse: "Joshua 9",
+    desc: "Learn how the Gibeonites deceived Joshua and the Israelites, and the importance of seeking God before making decisions.",
+    category: "Do You Know?"
   }
 ];
 
