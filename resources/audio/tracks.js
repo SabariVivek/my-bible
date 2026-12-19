@@ -1215,6 +1215,22 @@ const BIBLE_TRACKS = [
     verse: "Joshua 9",
     desc: "Learn how the Gibeonites deceived Joshua and the Israelites, and the importance of seeking God before making decisions.",
     category: "Do You Know?"
+  },
+  {
+    day: 124,
+    title: "The Power of Joshua's Prayer",
+    duration: "53:52 min",
+    verse: "Joshua 10",
+    desc: "Learn how Joshua prayed for the sun and moon to stand still, and discover the power of prayer and God's mighty response to his request.",
+    category: "Do You Know?"
+  },
+  {
+    day: 125,
+    title: "The 4th Person Who Fasted for 40 Days",
+    duration: "28:40 min",
+    verse: "Exodus 24",
+    desc: "Learn about the fourth person in the Bible who fasted for 40 days, and discover the significance of Moses' encounter with God on Mount Sinai.",
+    category: "Do You Know?"
   }
 ];
 
